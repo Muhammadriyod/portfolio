@@ -1,0 +1,29 @@
+#noname {
+    height: 85vh;   
+}
+
+.muhammad {
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.muhammad h1,
+.muhammad p {
+    width: 500px;
+}
+
+.shadow {
+    border-radius: 15px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.row {
+    margin-top: 200px;
+}
+.mol {
+    position: fixed;
+}
